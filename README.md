@@ -165,3 +165,8 @@ Go to chrome://extensions and click "Remove" on Iphrase. This wipes your saved k
 | "The text has changed since you highlighted it" | Use "Copy", or highlight it again |
 | Red lines but no yellow lines | Check your key, the yellow tick box, and that it isn't a one-line box |
 | Iphrase has stopped or shows an error on the extensions page | Check the folder hasn't been moved or renamed |
+
+**EXPECT TO KEEP USING THIS TOO WITH $20 API FROM DEEPSEEK FOR ABOUT 1 YEAR 
+Type a short message with yellow lines on and use one rewrite	12,000 to 25,000 messages
+Press a rewrite button on a short paragraph	70,000 to 140,000
+Full check of a long email (5,000 characters)	7,000 to 14,000**
